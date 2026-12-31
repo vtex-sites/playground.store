@@ -45,6 +45,23 @@ module.exports = {
   },
 
   // Production URLs
+  // TEST ONLY (vtex/faststore#3671): security response headers. Do not merge.
+  headers: [
+    {
+      source: "/:path*",
+      headers: [
+        { key: "Strict-Transport-Security", value: "max-age=300" },
+        { key: "Referrer-Policy", value: "strict-origin-when-cross-origin" },
+        { key: "Permissions-Policy", value: "camera=(), microphone=()" },
+        { key: "X-Content-Type-Options", value: "nosniff" },
+        {
+          key: "Content-Security-Policy",
+          value: "frame-ancestors 'self' https://*.myvtex.com",
+        },
+      ],
+    },
+  ],
+
   storeUrl: "https://playground.vtex.app",
   secureSubdomain: "https://secure.vtexfaststore.com/",
   checkoutUrl: "https://secure.vtexfaststore.com/checkout",

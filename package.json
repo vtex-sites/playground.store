@@ -30,5 +30,15 @@
     "node": "24.11.0",
     "yarn": "1.19.1"
   },
-  "author": "VTEX"
+  "author": "VTEX",
+  "resolutions": {
+    "@faststore/api": "https://pkg.pr.new/vtex/faststore/@faststore/api@f17d486",
+    "@faststore/cli": "https://pkg.pr.new/vtex/faststore/@faststore/cli@f17d486",
+    "@faststore/components": "https://pkg.pr.new/vtex/faststore/@faststore/components@f17d486",
+    "@faststore/core": "https://pkg.pr.new/vtex/faststore/@faststore/core@f17d486",
+    "@faststore/diagnostics": "https://pkg.pr.new/vtex/faststore/@faststore/diagnostics@f17d486",
+    "@faststore/lighthouse": "https://pkg.pr.new/vtex/faststore/@faststore/lighthouse@f17d486",
+    "@faststore/sdk": "https://pkg.pr.new/vtex/faststore/@faststore/sdk@f17d486",
+    "@faststore/ui": "https://pkg.pr.new/vtex/faststore/@faststore/ui@f17d486"
+  }
 }
