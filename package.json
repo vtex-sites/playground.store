@@ -4,8 +4,8 @@
   "description": "FastStore Base Starter",
   "private": true,
   "scripts": {
-    "dev": "faststore dev",
-    "build": "faststore build",
+    "dev": "node scripts/eager-product-gallery.js && faststore dev",
+    "build": "node scripts/eager-product-gallery.js && faststore build",
     "start": "faststore start",
     "cms-sync": "faststore cms-sync",
     "test": "faststore test"
@@ -30,5 +30,15 @@
     "node": "24.11.0",
     "yarn": "1.19.1"
   },
-  "author": "VTEX"
+  "author": "VTEX",
+  "resolutions": {
+    "@faststore/api": "https://pkg.pr.new/vtex/faststore/@faststore/api@061617d",
+    "@faststore/cli": "https://pkg.pr.new/vtex/faststore/@faststore/cli@061617d",
+    "@faststore/components": "https://pkg.pr.new/vtex/faststore/@faststore/components@061617d",
+    "@faststore/core": "https://pkg.pr.new/vtex/faststore/@faststore/core@061617d",
+    "@faststore/diagnostics": "https://pkg.pr.new/vtex/faststore/@faststore/diagnostics@061617d",
+    "@faststore/lighthouse": "https://pkg.pr.new/vtex/faststore/@faststore/lighthouse@061617d",
+    "@faststore/sdk": "https://pkg.pr.new/vtex/faststore/@faststore/sdk@061617d",
+    "@faststore/ui": "https://pkg.pr.new/vtex/faststore/@faststore/ui@061617d"
+  }
 }
