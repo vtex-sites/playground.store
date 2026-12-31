@@ -4,12 +4,11 @@
   "description": "FastStore Base Starter",
   "private": true,
   "scripts": {
-    "dev": "faststore dev",
-    "build": "faststore build",
+    "dev": "node scripts/eager-product-gallery.js && faststore dev",
+    "build": "node scripts/eager-product-gallery.js && faststore build",
     "start": "faststore start",
     "cms-sync": "faststore cms-sync",
-    "test": "faststore test",
-    "postinstall": "node scripts/eager-product-gallery.js"
+    "test": "faststore test"
   },
   "dependencies": {
     "@faststore/cli": "^4.11.4",

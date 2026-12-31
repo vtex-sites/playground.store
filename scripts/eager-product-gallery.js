@@ -1,7 +1,8 @@
 // TEST ONLY: renders the ProductGallery section without lazy loading, so the
 // gallery is server-rendered and hydrated on PLPs (what `skipLazyLoadingSection`
 // does for a section in the CMS). Used to check React error #421 on the
-// gallery (vtex/faststore#3670). Do not merge.
+// gallery (vtex/faststore#3670). Runs before `dev` and `build`, once the
+// whole repository is available (WebOps installs before copying it). Do not merge.
 const fs = require("fs");
 const path = require("path");
 
