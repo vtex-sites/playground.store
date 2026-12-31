@@ -8,10 +8,11 @@
     "build": "faststore build",
     "start": "faststore start",
     "cms-sync": "faststore cms-sync",
-    "test": "faststore test"
+    "test": "faststore test",
+    "postinstall": "node scripts/eager-product-gallery.js"
   },
   "dependencies": {
-    "@faststore/cli": "^4.11.4",
+    "@faststore/cli": "https://pkg.pr.new/vtex/faststore/@faststore/cli@061617d",
     "graphql": "^16.11.0",
     "react": "^18.2.0",
     "react-dom": "^18.2.0",
@@ -30,5 +31,15 @@
     "node": "24.11.0",
     "yarn": "1.19.1"
   },
-  "author": "VTEX"
+  "author": "VTEX",
+  "resolutions": {
+    "@faststore/api": "https://pkg.pr.new/vtex/faststore/@faststore/api@061617d",
+    "@faststore/cli": "https://pkg.pr.new/vtex/faststore/@faststore/cli@061617d",
+    "@faststore/components": "https://pkg.pr.new/vtex/faststore/@faststore/components@061617d",
+    "@faststore/core": "https://pkg.pr.new/vtex/faststore/@faststore/core@061617d",
+    "@faststore/diagnostics": "https://pkg.pr.new/vtex/faststore/@faststore/diagnostics@061617d",
+    "@faststore/lighthouse": "https://pkg.pr.new/vtex/faststore/@faststore/lighthouse@061617d",
+    "@faststore/sdk": "https://pkg.pr.new/vtex/faststore/@faststore/sdk@061617d",
+    "@faststore/ui": "https://pkg.pr.new/vtex/faststore/@faststore/ui@061617d"
+  }
 }
