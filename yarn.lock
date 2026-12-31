@@ -1592,7 +1592,7 @@
   dependencies:
     fast-deep-equal "^3.1.3"
 
-"@faststore/api@https://pkg.pr.new/vtex/faststore/@faststore/api@061617d", "@faststore/api@https://pkg.pr.new/vtex/faststore/@faststore/api@061617de6abd5b2259d95a4ea3f95f7845f89959":
+"@faststore/api@4.13.0", "@faststore/api@https://pkg.pr.new/vtex/faststore/@faststore/api@061617d", "@faststore/api@https://pkg.pr.new/vtex/faststore/@faststore/api@061617de6abd5b2259d95a4ea3f95f7845f89959":
   version "4.14.0-dev.0"
   resolved "https://pkg.pr.new/vtex/faststore/@faststore/api@061617d#37f4a28d00c569e1fc7619adba4f8aee32e99d38"
   dependencies:
@@ -1606,6 +1606,32 @@
     isomorphic-unfetch "^3.1.0"
     p-limit "^3.1.0"
     sanitize-html "^2.11.0"
+
+"@faststore/cli@^4.11.4":
+  version "4.13.0"
+  resolved "https://registry.yarnpkg.com/@faststore/cli/-/cli-4.13.0.tgz#9ab0150dd88a364b6becc3e9ccfb98bd9cc70a3e"
+  integrity sha512-LmJooVoIDw1i3qLaTgqjMwjLGyJNv6MFiqN/9lHOKaoWJ2cvTQvNobYdB9Xb+LIedy/OMvKnrvP0WOgFihGTCw==
+  dependencies:
+    "@antfu/ni" "0.21.12"
+    "@faststore/api" "4.13.0"
+    "@faststore/core" "4.13.0"
+    "@graphql-codegen/cli" "6.1.1"
+    "@graphql-tools/merge" "9.1.1"
+    "@graphql-tools/utils" "10.10.1"
+    "@inquirer/prompts" "^7.10.1"
+    "@oclif/core" "^4"
+    "@oclif/plugin-help" "^6"
+    "@oclif/plugin-not-found" "^3"
+    "@vtex/faststore-sdk" "0.1.1-canary.5"
+    chalk "~4.1.2"
+    chokidar "^3.5.3"
+    degit "^2.8.4"
+    dotenv "^16.4.5"
+    fs-extra "^11"
+    globby "^15.0.0"
+    oclif "^4"
+    ora "5.4.1"
+    prettier "^3.1.0"
 
 "@faststore/cli@https://pkg.pr.new/vtex/faststore/@faststore/cli@061617d":
   version "4.14.0-dev.0"
@@ -1639,7 +1665,7 @@
     react-intersection-observer "^8.32.5"
     react-swipeable "^7.0.0"
 
-"@faststore/core@https://pkg.pr.new/vtex/faststore/@faststore/core@061617d", "@faststore/core@https://pkg.pr.new/vtex/faststore/@faststore/core@061617de6abd5b2259d95a4ea3f95f7845f89959":
+"@faststore/core@4.13.0", "@faststore/core@https://pkg.pr.new/vtex/faststore/@faststore/core@061617d", "@faststore/core@https://pkg.pr.new/vtex/faststore/@faststore/core@061617de6abd5b2259d95a4ea3f95f7845f89959":
   version "4.14.0-dev.0"
   resolved "https://pkg.pr.new/vtex/faststore/@faststore/core@061617d#5e37a34efdf55749793f50d0dc119dd573870045"
   dependencies:

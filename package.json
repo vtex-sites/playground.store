@@ -12,7 +12,7 @@
     "postinstall": "node scripts/eager-product-gallery.js"
   },
   "dependencies": {
-    "@faststore/cli": "https://pkg.pr.new/vtex/faststore/@faststore/cli@061617d",
+    "@faststore/cli": "^4.11.4",
     "graphql": "^16.11.0",
     "react": "^18.2.0",
     "react-dom": "^18.2.0",
